@@ -890,3 +890,574 @@
       <td> </td>
     </tr>
   </table>
+  <table>
+    <h3>Object properties</h3>
+    <tr>
+      <th>Original class</th>
+      <th>Comment</th>
+      <th>New class/type</th>
+      <th>Comment</th>
+    </tr>
+    <tr>
+      <td>
+        <h3>has Document (<a href="http://pcp-on-web.de/ontology#corporationDocument" target="_blank">http://pcp-on-web.de/ontology#corporationDocument</a>)</h3>
+        <br/>Definition: "Documents related to corporations and institutions, e.g. deeds of appointment ratified by the sovereignty."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Document" target="_blank">http://pcp-on-web.de/ontology#Document</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>corresponds (<a href="http://pcp-on-web.de/ontology#corresponds" target="_blank">http://pcp-on-web.de/ontology#corresponds﻿</a>)</h3>
+        <br/>Definition: "Assigns to the correspondence between persons, e.g. proven via editions or heritage plattforms such as KALLIOPE."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <a href="http://xmlns.com/foaf/0.1/knows" target="_blank">http://xmlns.com/foaf/0.1/knows</a>
+        <br/>Subproperty of: <a href="http://xmlns.com/foaf/0.1/knows" target="_blank">http://xmlns.com/foaf/0.1/knows</a>
+        <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has been derived from (<a href="http://pcp-on-web.de/ontology#derivedFrom" target="_blank">http://pcp-on-web.de/ontology#derivedFrom</a>)</h3>
+        <br/>Definition: "Wird für das Alignment genutzt."<br/>Domain: <a href="http://www.w3.org/2002/07/owl#Thing" target="_blank">http://www.w3.org/2002/07/owl#Thing</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>disputation has dissertation (<a href="http://pcp-on-web.de/ontology#disputationHasDissertation" target="_blank">http://pcp-on-web.de/ontology#disputationHasDissertation</a>)</h3>
+        <br/>Definition: "Assigns a disputation to a dissertation."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Dissertation" target="_blank">http://pcp-on-web.de/ontology#Dissertation</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>enrolled student (<a href="http://pcp-on-web.de/ontology#enrollment" target="_blank">http://pcp-on-web.de/ontology#enrollment</a>)</h3>
+        <br/>Definition: "Most likely latinized name of a student at the enrollment document of a university."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Student" target="_blank">http://pcp-on-web.de/ontology#Student</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>female (<a href="http://pcp-on-web.de/ontology#female" target="_blank">http://pcp-on-web.de/ontology#female</a>)</h3>
+        <br/>Definition: "Refers to the female sex or female gender of a person."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Gender" target="_blank">http://pcp-on-web.de/ontology#Gender</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>genderqueer (<a href="http://pcp-on-web.de/ontology#genderqueer" target="_blank">http://pcp-on-web.de/ontology#genderqueer</a>)</h3>
+        <br/>Definition: "Refers to the genderqueer identity of a person."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Gender" target="_blank">http://pcp-on-web.de/ontology#Gender</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>Geoname location (<a href="http://pcp-on-web.de/ontology#geonameLocation" target="_blank">http://pcp-on-web.de/ontology#geonameLocation</a>)</h3>
+        <br/>Definition: "The Resource location's URL in http://geonames.org."<br/>Domain: <a href="http://www.w3.org/2000/01/rdf-schema#Resource" target="_blank">http://www.w3.org/2000/01/rdf-schema#Resource</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has auction catalogue (<a href="http://pcp-on-web.de/ontology#hasAuctionCatalogue" target="_blank">http://pcp-on-web.de/ontology#hasAuctionCatalogue</a>)</h3>
+        <br/>Definition: ""<br/>Domain: <a href="http://pcp-on-web.de/ontology#AuctionCatalogue" target="_blank">http://pcp-on-web.de/ontology#AuctionCatalogue</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td﻿> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>hat author (<a href="http://pcp-on-web.de/ontology#hasAuthor" target="_blank">http://pcp-on-web.de/ontology#hasAuthor</a>)</h3>
+        <br/>Definition: "Refers to the authorship of a document."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Corporation" target="_blank">http://pcp-on-web.de/ontology#Corporation</a>,<a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <a href="http://purl.org/dc/terms/creator" target="_blank">http://purl.org/dc/terms/creator</a>
+        <br/>Subproperty of: <a href="http://purl.org/dc/terms/creator" target="_blank">http://purl.org/dc/terms/creator</a>
+        <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has child (<a href="http://pcp-on-web.de/ontology#hasChild" target="_blank">http://pcp-on-web.de/ontology#hasChild</a>)</h3>
+        <br/>Definition: "Refers to the cild, foster child, adoptive child of a professor."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has comment (<a href="http://pcp-on-web.de/ontology#hasComment" target="_blank">http://pcp-on-web.de/ontology#hasComment</a>)</h3>
+        <br/>Definition: "Infos from comment in the original database."<br/>Domain: <a href="http://www.w3.org/2001/XMLSchema#Literal" target="_blank">http://www.w3.org/2001/XMLSchema#Literal</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has contributor (<a href="http://pcp-on-web.de/ontology#hasContributor" target="_blank">http://pcp-on-web.de/ontology#hasContributor</a>)</h3>
+        <br/>Definition: "Refers to the contributor in the developement process of a document."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Corporation" target="_blank">http://pcp-on-web.de/ontology#Corporation</a>,<a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <a href="http://purl.org/dc/terms/contributor" target="_blank">http://purl.org/dc/terms/contributor</a>
+        <br/>Subproperty of: <a href="http://purl.org/dc/terms/contributor" target="_blank">http://purl.org/dc/terms/contributor</a>
+        <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has creator (<a href="http://pcp-on-web.de/ontology#hasCreator" target="_blank">http://pcp-on-web.de/ontology#hasCreator</a>)</h3>
+        <br/>Definition: "Creator of a document."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Corporation" target="_blank">http://pcp-on-web.de/ontology#Corporation</a>,<a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <a href="http://pcp-on-web.de/ontology#hasContributor" target="_blank">http://pcp-on-web.de/ontology#hasContributor</a>,<a href="http://purl.org/dc/terms/creator" target="_blank">http://purl.org/dc/terms/creator</a>
+        <br/>Subproperty of: <a href="http://pcp-on-web.de/ontology#hasContributor" target="_blank">http://pcp-on-web.de/ontology#hasContributor</a>,<a href="http://purl.org/dc/terms/creator" target="_blank">http://purl.org/dc/terms/creator</a>
+        <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has dedicatee (<a href="http://pcp-on-web.de/ontology#hasDedicatee" target="_blank">http://pcp-on-web.de/ontology#hasDedicatee</a>)</h3>
+        <br/>Definition: "Refers to the dedicatee of a publication."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        ﻿<br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has enrollment (<a href="http://pcp-on-web.de/ontology#hasEnrollment" target="_blank">http://pcp-on-web.de/ontology#hasEnrollment</a>)</h3>
+        <br/>Definition: "Refers to the enrollment of a person at a university."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Enrollment" target="_blank">http://pcp-on-web.de/ontology#Enrollment</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has faculty (<a href="http://pcp-on-web.de/ontology#hasFaculty" target="_blank">http://pcp-on-web.de/ontology#hasFaculty</a>)</h3>
+        <br/>Definition: "Links documents and offices to a faculty."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Faculty" target="_blank">http://pcp-on-web.de/ontology#Faculty</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has husband (<a href="http://pcp-on-web.de/ontology#hasHusband" target="_blank">http://pcp-on-web.de/ontology#hasHusband</a>)</h3>
+        <br/>Definition: "Refers to persons who appear as husbands."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <a href="http://pcp-on-web.de/ontology#hasParent" target="_blank">http://pcp-on-web.de/ontology#hasParent</a>
+        <br/>Subproperty of: <a href="http://pcp-on-web.de/ontology#hasParent" target="_blank">http://pcp-on-web.de/ontology#hasParent</a>
+        <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has inscriber (<a href="http://pcp-on-web.de/ontology#hasInscriber" target="_blank">http://pcp-on-web.de/ontology#hasInscriber</a>)</h3>
+        <br/>Definition: "Designates the inscriber to a friendship book."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has institution (<a href="http://pcp-on-web.de/ontology#hasInstution" target="_blank">http://pcp-on-web.de/ontology#hasInstution</a>)</h3>
+        <br/>Definition: "Assigns structured institutions to learned societies, e.g. Academies of Sciences."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Institution" target="_blank">http://pcp-on-web.de/ontology#Institution</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has keyword (<a href="http://pcp-on-web.de/ontology#hasKeyword" target="_blank">http://pcp-on-web.de/ontology#hasKeyword</a>)</h3>
+        <br/>Definition: "Links documents to keyword specification."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Keyword" target="_blank">http://pcp-on-web.de/ontology#Keyword</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has opponent (<a href="http://pcp-on-web.de/ontology#hasOpponent" target="_blank">http://pcp-on-web.de/ontology#hasOpponent</a>)</h3>
+        <br/>Definition: "Refers to the persons who acted as opponents at a disputation. Opponents are rarely indicated in printed disputation papers aka dissertations and could consist of teachers as well as students."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has origin (<a href="http://pcp-on-web.de/ontology#hasOrigin" target="_blank">http://pcp-on-web.de/ontology#hasOrigin﻿</a>)</h3>
+        <br/>Definition: "Refers to the geographical origin of persons."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Location" target="_blank">http://pcp-on-web.de/ontology#Location</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has parent (<a href="http://pcp-on-web.de/ontology#hasParent" target="_blank">http://pcp-on-web.de/ontology#hasParent</a>)</h3>
+        <br/>Definition: "Refers to persons who appear as parents."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has praeses (<a href="http://pcp-on-web.de/ontology#hasPraeses" target="_blank">http://pcp-on-web.de/ontology#hasPraeses</a>)</h3>
+        <br/>Definition: "Refers to the person who is the praeses - the head - of a disputation."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has publication (<a href="http://pcp-on-web.de/ontology#hasPublication" target="_blank">http://pcp-on-web.de/ontology#hasPublication</a>)</h3>
+        <br/>Definition: "..."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Publication" target="_blank">http://pcp-on-web.de/ontology#Publication</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has publisher (<a href="http://pcp-on-web.de/ontology#hasPublisher" target="_blank">http://pcp-on-web.de/ontology#hasPublisher</a>)</h3>
+        <br/>Definition: "Gives the publisher of a document."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Corporation" target="_blank">http://pcp-on-web.de/ontology#Corporation</a>,<a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <a href="http://purl.org/dc/terms/publisher" target="_blank">http://purl.org/dc/terms/publisher</a>
+        <br/>Subproperty of: <a href="http://purl.org/dc/terms/publisher" target="_blank">http://purl.org/dc/terms/publisher</a>
+        <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has recommendation (<a href="http://pcp-on-web.de/ontology#hasRecommendation" target="_blank">http://pcp-on-web.de/ontology#hasRecommendation</a>)</h3>
+        <br/>Definition: "Refers to any given recommendation of a candidate."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Recommendation" target="_blank">http://pcp-on-web.de/ontology#Recommendation</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has respondent (<a href="http://pcp-on-web.de/ontology#hasRespondent" target="_blank">http://pcp-on-web.de/ontology#hasRespondent</a>)</h3>
+        <br/>Definition: "Refers to the person who is undergoing the act of disputation, called respondent."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has school (<a href="http://pcp-on-web.de/ontology#hasSchool" target="_blank">http://pcp-on-web.de/ontology#hasSchool</a>)</h3>
+        <br/>Definition: "Refers to the institution of primary education."<br/>Domain: <a href="http://pcp-on-web.de/ontology#School" target="_blank">http://pcp-on-web.de/ontology#School</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td﻿> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has Semester (<a href="http://pcp-on-web.de/ontology#hasSemester" target="_blank">http://pcp-on-web.de/ontology#hasSemester</a>)</h3>
+        <br/>Definition: "Gives the semester of a university study."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Semester" target="_blank">http://pcp-on-web.de/ontology#Semester</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has stage of life (<a href="http://pcp-on-web.de/ontology#hasStageOfLife" target="_blank">http://pcp-on-web.de/ontology#hasStageOfLife</a>)</h3>
+        <br/>Definition: "Stage of life of a lecturer."<br/>Domain: <a href="http://pcp-on-web.de/ontology#StageOfLife" target="_blank">http://pcp-on-web.de/ontology#StageOfLife</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has Subject (<a href="http://pcp-on-web.de/ontology#hasSubject" target="_blank">http://pcp-on-web.de/ontology#hasSubject</a>)</h3>
+        <br/>Definition: "Assigns a dissertation to a subject."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Subject" target="_blank">http://pcp-on-web.de/ontology#Subject</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has well-wisher (<a href="http://pcp-on-web.de/ontology#hasWell-wisher" target="_blank">http://pcp-on-web.de/ontology#hasWell-wisher</a>)</h3>
+        <br/>Definition: "Refers to the well-wisher of a publication, e.g. the well-wisher to a disputant. These well-wishing writings are usually found at the end of a dissertation."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>has wife (<a href="http://pcp-on-web.de/ontology#hasWife" target="_blank">http://pcp-on-web.de/ontology#hasWife</a>)</h3>
+        <br/>Definition: "Refers to the person who appears as a wife."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <a href="http://pcp-on-web.de/ontology#hasParent" target="_blank">http://pcp-on-web.de/ontology#hasParent</a>
+        <br/>Subproperty of: <a href="http://pcp-on-web.de/ontology#hasParent" target="_blank">http://pcp-on-web.de/ontology#hasParent</a>
+        <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>is attributed to (<a href="http://pcp-on-web.de/ontology#isAttributedTo" target="_blank">http://pcp-on-web.de/ontology#isAttributedTo</a>)</h3>
+        <br/>Definition: "Refer to persons, or specifically lecturers, who are assigned to a family dynasty in the data."<br/>Domain: <a href="http://pcp-on-web.de/ontology#FamilyDynasty" target="_blank">http://pcp-on-web.de/ontology#FamilyDynasty</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>is part of faculty (<a href="http://pcp-on-web.de/ontology#isPartOfFaculty" target="_blank">http://pcp-on-web.de/ontology#isPartOfFaculty</a>)</h3>
+        <br/>Definition: "Refers to chairs of the individual faculties."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Faculty" target="_blank">http://pcp-on-web.de/ontology#Faculty</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>is part of university (<a href="http://pcp-on-web.de/ontology#isPartOfUniversity" target="_blank">http://pcp-on-web.de/ontology#isPartOfUniversity</a>)</h3>
+        <br/>Definition: "Refers to the constituent parts of a university."﻿<br/>Domain: <a href="http://pcp-on-web.de/ontology#University" target="_blank">http://pcp-on-web.de/ontology#University</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>lecture is of type (<a href="http://pcp-on-web.de/ontology#lectureIsOfType" target="_blank">http://pcp-on-web.de/ontology#lectureIsOfType</a>)</h3>
+        <br/>Definition: "Refers to the specific type of a lecture."<br/>Domain: <a href="http://pcp-on-web.de/ontology#LectureType" target="_blank">http://pcp-on-web.de/ontology#LectureType</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>location of a corporation (<a href="http://pcp-on-web.de/ontology#locationCorporation" target="_blank">http://pcp-on-web.de/ontology#locationCorporation</a>)</h3>
+        <br/>Definition: "Refers to the geographical location of a corporation."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Location" target="_blank">http://pcp-on-web.de/ontology#Location</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>location of a document (<a href="http://pcp-on-web.de/ontology#locationDocument" target="_blank">http://pcp-on-web.de/ontology#locationDocument</a>)</h3>
+        <br/>Definition: "Refers to the geographical location of a document, e.g. location of a publication."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Location" target="_blank">http://pcp-on-web.de/ontology#Location</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>male (<a href="http://pcp-on-web.de/ontology#male" target="_blank">http://pcp-on-web.de/ontology#male</a>)</h3>
+        <br/>Definition: "Refers to the male sex or male gender of a person."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Gender" target="_blank">http://pcp-on-web.de/ontology#Gender</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>membership has institution (<a href="http://pcp-on-web.de/ontology#membershipSociety" target="_blank">http://pcp-on-web.de/ontology#membershipSociety</a>)</h3>
+        <br/>Definition: "Adds the membership to an institution."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Societies" target="_blank">http://pcp-on-web.de/ontology#Societies</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>nominates (<a href="http://pcp-on-web.de/ontology#nominates" target="_blank">http://pcp-on-web.de/ontology#nominates</a>)</h3>
+        <br/>Definition: "Refers to nomination lists which were handed in  to the territorial administration by the faculties in  order to choose and to vocate a  candidate for a university chair. Those lists can be found in relevant archives."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Candidacy" target="_blank">http://pcp-on-web.de/ontology#Candidacy</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>owner (<a href="http://pcp-on-web.de/ontology#owner" target="_blank">http://pcp-on-web.de/ontology#owner</a>)</h3>
+        <br/>Definition: "Refers to the owner of a friendship book."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>owns (<a href="http://pcp-on-web.de/ontology#owns" target="_blank">http://pcp-on-web.de/ontology#owns</a>)</h3>
+        ﻿<br/>Definition: "Refers to the ownership of a teaching or research collection."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Collection" target="_blank">http://pcp-on-web.de/ontology#Collection</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>Relevant documents of a stage of life. (<a href="http://pcp-on-web.de/ontology#relatedDocument" target="_blank">http://pcp-on-web.de/ontology#relatedDocument</a>)</h3>
+        <br/>Definition: "Relevant documents of a stage of life."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Document" target="_blank">http://pcp-on-web.de/ontology#Document</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>location of stage of life (<a href="http://pcp-on-web.de/ontology#stageOfLifeLocation" target="_blank">http://pcp-on-web.de/ontology#stageOfLifeLocation</a>)</h3>
+        <br/>Definition: "Adds a geographical location to a stage of life of a lecturer."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Location" target="_blank">http://pcp-on-web.de/ontology#Location</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>is student (<a href="http://pcp-on-web.de/ontology#student" target="_blank">http://pcp-on-web.de/ontology#student</a>)</h3>
+        <br/>Definition: "Refers to the lecturer as a student."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Student" target="_blank">http://pcp-on-web.de/ontology#Student</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>tagged (<a href="http://pcp-on-web.de/ontology#tagged" target="_blank">http://pcp-on-web.de/ontology#tagged</a>)</h3>
+        <br/>Definition: "Gives information that is unspecifically hidden in databases under keywords, comments or notes."<br/>Domain: <a href="http://pcp-on-web.de/ontology#Keyword" target="_blank">http://pcp-on-web.de/ontology#Keyword</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3> (<a href="http://pcp-on-web.de/ontology#title" target="_blank">http://pcp-on-web.de/ontology#title</a>)</h3>
+        <br/>Definition: ""<br/>Domain: <a href="http://www.w3.org/2001/XMLSchema#literal" target="_blank">http://www.w3.org/2001/XMLSchema#literal</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>vocates (<a href="http://pcp-on-web.de/ontology#vocates" target="_blank">http://pcp-on-web.de/ontology#vocates</a>)</h3>
+        <br/>Definition: "Territorial rulership vocates or confirms academic offices."<br/>Domain: <a href="http://pcp-on-web.de/ontology#AcademicOffice" target="_blank">http://pcp-on-web.de/ontology#AcademicOffice</a>
+        <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3> (<a href="http://purl.org/dc/terms/contributor" target="_blank">http://purl.org/dc/terms/contributor</a>)</h3>
+        <br/>Definition: ""<br/>Domain: <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3> (<a href="http://purl.org/dc/terms/publisher" target="_blank">http://purl.org/dc/terms/publisher</a>)</h3>
+        <br/>Definition: ""<br/>Domain: <br/>Range: <br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>
+        <h3> (<a href="http://xmlns.com/foaf/0.1/knows" target="_blank">http://xmlns.com/foaf/0.1/knows</a>)</h3>
+        <br/>Definition: ""<br/>Domain: <br/>Range: ﻿<br/>Subproperty of: <br/>
+      </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+  </table>
+
