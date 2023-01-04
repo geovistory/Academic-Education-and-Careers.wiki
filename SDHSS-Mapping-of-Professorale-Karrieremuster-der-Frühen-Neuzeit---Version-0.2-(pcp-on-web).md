@@ -2,8 +2,9 @@
 
 
 # Mapping
+
+## Classes
 <table>
-    <thead>Classes</thead>
     <tr>
       <th>Original class</th>
       <th>Comment</th>
