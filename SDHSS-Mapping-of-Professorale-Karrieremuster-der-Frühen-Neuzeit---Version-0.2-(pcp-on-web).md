@@ -4,8 +4,9 @@
 # Mapping
 
 ## Classes
+
 <table>
-    <tr>
+  <tr>
       <th>Original class</th>
       <th>Comment</th>
       <th>New class/type</th>
