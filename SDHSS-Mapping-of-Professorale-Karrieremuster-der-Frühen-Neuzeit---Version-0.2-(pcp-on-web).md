@@ -3,28 +3,9 @@
 
 # Mapping
 
-## Classes
-
-<table>
-  <tr>
-    <th>Person 1</th>
-    <th>Person 2</th>
-    <th>Person 3</th>
-  </tr>
-  <tr>
-    <td>Emil</td>
-    <td>Tobias</td>
-    <td>Linus</td>
-  </tr>
-  <tr>
-    <td>16</td>
-    <td>14</td>
-    <td>10</td>
-  </tr>
-</table> 
-
-<table>
-  <tr>
+  <table>
+    <h2>Classes</h2>
+    <tr>
       <th>Original class</th>
       <th>Comment</th>
       <th>New class/type</th>
@@ -1078,7 +1059,7 @@
     </tr>
   </table>
   <table>
-    <thead>Object properties</thead>
+    <h2>Object properties</h2>
     <tr>
       <th>Original class</th>
       <th>Comment</th>
@@ -1149,7 +1130,7 @@
     </tr>
     <tr>
       <td>
-        <strong>female (<a href="http://pcp-on-web.de/ontology#female"﻿ target="_blank">http://pcp-on-web.de/ontology#female</a>)</strong>
+        <strong>female (<a href="http://pcp-on-web.de/ontology#female" target﻿="_blank">http://pcp-on-web.de/ontology#female</a>)</strong>
         <p>Definition: "Refers to the female sex or female gender of a person."</p>
         <p>Domain: <a href="http://pcp-on-web.de/ontology#Gender" target="_blank">http://pcp-on-web.de/ontology#Gender</a>
           <br/>Range: <br/>Subproperty of: <br/>
@@ -1235,8 +1216,8 @@
     </tr>
     <tr>
       <td>
-        <strong>has contributor (<a href="http://pcp-on-web.de/ontology#hasContributor" target="_blank">http://pcp-on-web.de/ontology#hasContributor</a>)</strong>﻿
-        <p>Definition: "Refers to the contributor in the developement process of a document."</p>
+        <strong>has contributor (<a href="http://pcp-on-web.de/ontology#hasContributor" target="_blank">http://pcp-on-web.de/ontology#hasContributor</a>)</strong>
+        ﻿<p>Definition: "Refers to the contributor in the developement process of a document."</p>
         <p>Domain: <a href="http://pcp-on-web.de/ontology#Corporation" target="_blank">http://pcp-on-web.de/ontology#Corporation</a>; <a href="http://pcp-on-web.de/ontology#Person" target="_blank">http://pcp-on-web.de/ontology#Person</a>
           <br/>Range: <a href="http://purl.org/dc/terms/contributor" target="_blank">http://purl.org/dc/terms/contributor</a>
           <br/>Subproperty of: <a href="http://purl.org/dc/terms/contributor" target="_blank">http://purl.org/dc/terms/contributor</a>
@@ -1309,7 +1290,7 @@
       </td>
       <td> </td>
       <td> </td>
-      ﻿<td> </td>
+      <td﻿> </td>
     </tr>
     <tr>
       <td>
@@ -1399,7 +1380,7 @@
       <td>
         <strong>has publication (<a href="http://pcp-on-web.de/ontology#hasPublication" target="_blank">http://pcp-on-web.de/ontology#hasPublication</a>)</strong>
         <p>Definition: "..."</p>
-        ﻿<p>Domain: <a href="http://pcp-on-web.de/ontology#Publication" target="_blank">http://pcp-on-web.de/ontology#Publication</a>
+        <p>﻿Domain: <a href="http://pcp-on-web.de/ontology#Publication" target="_blank">http://pcp-on-web.de/ontology#Publication</a>
           <br/>Range: <br/>Subproperty of: <br/>
         </p>
       </td>
