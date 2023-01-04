@@ -2,21 +2,4 @@
 
 
 # Mapping
-
- <table>
-  <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
-  </tr>
-  <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
-  </tr>
-  <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
-  </tr>
-</table> 
+<tr><td><a href="http://pcp-on-web.de/ontology#AcademicDocuments">http://pcp-on-web.de/ontology#AcademicDocuments</a><br/>Academic Documents</td><td></td><td></td><td></td></tr><tr><td><a href="http://pcp-on-web.de/ontology#AcademicOffice">http://pcp-on-web.de/ontology#AcademicOffice</a><br/>Academic office</td><td></td><td></td><td></td></tr>
