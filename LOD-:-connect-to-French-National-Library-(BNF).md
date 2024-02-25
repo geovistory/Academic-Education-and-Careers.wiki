@@ -93,7 +93,7 @@ OPTIONAL {
           }
         FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
 
-  BIND ( URI(STRBEFORE(STR(?BNFUri), "#foaf:Person")) AS ?BNFUri_corr)
+    BIND(URI(CONCAT((STRBEFORE(STR(?BNFUri), "#foaf:Person")), '#about')) AS ?BNFUri_corr)
   
   OPTIONAL {
   
