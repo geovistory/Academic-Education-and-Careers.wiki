@@ -27,7 +27,7 @@ WHERE {
   }
   LIMIT 50}
   SERVICE &lt;https://data.idref.fr/sparql&gt; {
-      ??idRefUri owl:sameAs ?BNFUri.
+      ?idRefUri owl:sameAs ?BNFUri.
 OPTIONAL {
     ?idRefUri skos:prefLabel ?prefLabel .
     }
