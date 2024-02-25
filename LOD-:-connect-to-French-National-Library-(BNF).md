@@ -26,7 +26,7 @@ WHERE {
       BIND (URI(?uri) as ?idRefUri)
   }
   LIMIT 50}
-  SERVICE <https://data.idref.fr/sparql> {
+  SERVICE &lt;https://data.idref.fr/sparql&gt; {
       ?idRefUri owl:sameAs ?BNFUri;
            skos:prefLabel ?prefLabel .
           }
