@@ -27,13 +27,17 @@ WHERE {
   }
   LIMIT 50}
   SERVICE &lt;https://data.idref.fr/sparql&gt; {
-      ?idRefUri owl:sameAs ?BNFUri;
-           skos:prefLabel ?prefLabel .
+      ??idRefUri owl:sameAs ?BNFUri.
+OPTIONAL {
+    ?idRefUri skos:prefLabel ?prefLabel .
+    }
           }
         FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
     }
     LIMIT 1000
 </code>
+
+
 
 444 perons
 
