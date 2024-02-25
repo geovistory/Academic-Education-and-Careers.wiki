@@ -16,7 +16,7 @@ PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
 PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
 PREFIX owl: &lt;http://www.w3.org/2004/02/skos/core#&gt;
 
-SELECT DISTINCT ?geovPerson ?geovPersname ?BNFUri ?prefLabel 
+SELECT DISTINCT ?geovPerson ?geovPersname ?idRefUri ?prefLabel ?BNFUri 
 WHERE {
   {SELECT *
     {?geovPerson a n1:c21 ;
@@ -27,8 +27,8 @@ WHERE {
   }
   LIMIT 50}
   SERVICE <https://data.idref.fr/sparql> {
-      ?idRefUri owl:sameAs> ?BNFUri;
-           skos:prefLabel> ?prefLabel .
+      ?idRefUri owl:sameAs ?BNFUri;
+           skos:prefLabel ?prefLabel .
           }
         FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
     }
@@ -46,7 +46,7 @@ PREFIX owl: &lt;http://www.w3.org/2004/02/skos/core#&gt;
 
 SELECT (COUNT(*) as ?freq)
 WHERE {
-SELECT DISTINCT ?geovPerson ?geovPersname ?BNFUri ?prefLabel 
+SELECT DISTINCT ?geovPerson ?idRefUri  ?BNFUri 
 WHERE {
   {SELECT *
     {?geovPerson a n1:c21 ;
@@ -57,8 +57,7 @@ WHERE {
   }
   }
   SERVICE &lt;https://data.idref.fr/sparql&gt; {
-      ?idRefUri owl:sameAs ?BNFUri;
-           <http://www.w3.org/2004/02/skos/core#prefLabel> ?prefLabel .
+      ?idRefUri owl:sameAs ?BNFUri.
           }
         FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
     }
