@@ -46,7 +46,6 @@ OPTIONAL {
 PREFIX n1: &lt;https://ontome.net/ontology/&gt;
 PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
 PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
-PREFIX owl: &lt;http://www.w3.org/2004/02/skos/core#&gt;
 
 SELECT (COUNT(*) as ?freq)
 WHERE {
@@ -54,7 +53,6 @@ SELECT DISTINCT ?geovPerson ?idRefUri  ?BNFUri
 WHERE {
   {SELECT *
     {?geovPerson a n1:c21 ;
-  	rdfs:label ?geovPersname;
   	n1:p1943 / n1:p1843 ?uri .
       FILTER ( strstarts(?uri,"http://www.idref"))
       BIND (URI(?uri) as ?idRefUri)
