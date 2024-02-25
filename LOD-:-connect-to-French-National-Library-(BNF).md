@@ -39,7 +39,7 @@ OPTIONAL {
 
 
 
-444 perons
+### 24 February 2024: 274 persons
 
 
 <code SQL>
