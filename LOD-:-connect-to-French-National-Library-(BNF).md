@@ -97,11 +97,10 @@ OPTIONAL {
   
   OPTIONAL {
   
-  SERVICE &lt;https://data.bnf.fr/sparql&lgt; {
+  SERVICE &lt;https://data.bnf.fr/sparql&gt; {
     ?BNFUri_corr ?p ?o}
   }
-
-    }
-    LIMIT 1000
+   }
+   LIMIT 1000
 </code>
 
