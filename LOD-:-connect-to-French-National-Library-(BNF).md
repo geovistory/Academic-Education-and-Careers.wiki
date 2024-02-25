@@ -14,7 +14,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
 PREFIX n1: &lt;https://ontome.net/ontology/&gt;
 PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
 PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
-PREFIX owl: &lt;http://www.w3.org/2004/02/skos/core#&gt;
+PREFIX skos: &lt;http://www.w3.org/2004/02/skos/core#&gt;
 
 SELECT DISTINCT ?geovPerson ?geovPersname ?idRefUri ?prefLabel ?BNFUri 
 WHERE {
