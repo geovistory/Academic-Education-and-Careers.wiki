@@ -10,9 +10,12 @@
 In this query we limit first to 20 the list of Geovistory persons, then we count how man are linked without restrictions
 
 
-<code SQL>
+<code>
 PREFIX n1: &lt;https://ontome.net/ontology/&gt;
 PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
+PREFIX owl: &lt;http://www.w3.org/2004/02/skos/core#&gt;
+
 SELECT DISTINCT ?geovPerson ?geovPersname ?BNFUri ?prefLabel 
 WHERE {
   {SELECT *
@@ -22,10 +25,10 @@ WHERE {
       FILTER ( strstarts(?uri,"http://www.idref"))
       BIND (URI(?uri) as ?idRefUri)
   }
-  LIMIT 20}
+  LIMIT 50}
   SERVICE <https://data.idref.fr/sparql> {
-      ?idRefUri <http://www.w3.org/2002/07/owl#sameAs> ?BNFUri;
-           <http://www.w3.org/2004/02/skos/core#prefLabel> ?prefLabel .
+      ?idRefUri owl:sameAs> ?BNFUri;
+           skos:prefLabel> ?prefLabel .
           }
         FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
     }
@@ -38,6 +41,9 @@ WHERE {
 <code SQL>
 PREFIX n1: &lt;https://ontome.net/ontology/&gt;
 PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
+PREFIX owl: &lt;http://www.w3.org/2004/02/skos/core#&gt;
+
 SELECT (COUNT(*) as ?freq)
 WHERE {
 SELECT DISTINCT ?geovPerson ?geovPersname ?BNFUri ?prefLabel 
@@ -50,8 +56,8 @@ WHERE {
       BIND (URI(?uri) as ?idRefUri)
   }
   }
-  SERVICE <https://data.idref.fr/sparql> {
-      ?idRefUri <http://www.w3.org/2002/07/owl#sameAs> ?BNFUri;
+  SERVICE &lt;https://data.idref.fr/sparql&gt; {
+      ?idRefUri owl:sameAs ?BNFUri;
            <http://www.w3.org/2004/02/skos/core#prefLabel> ?prefLabel .
           }
         FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
