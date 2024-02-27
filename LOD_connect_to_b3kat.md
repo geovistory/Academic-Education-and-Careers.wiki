@@ -45,6 +45,52 @@ https://lod.b3kat.de/doc/dokumentation/b3kat-sparql-guide
         }
 
 
+# A l'envers 
+
+Mais ne march pas
+
+   PREFIX  rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX  rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+PREFIX  owl:<http://www.w3.org/2002/07/owl#>
+PREFIX  dc:<http://purl.org/dc/elements/1.1/>
+PREFIX  dct:<http://purl.org/dc/terms/>
+PREFIX  dcmitype:<http://purl.org/dc/dcmitype/>
+PREFIX  bibo:<http://purl.org/ontology/bibo/>
+PREFIX  frbr:<http://purl.org/vocab/frbr/core#>
+PREFIX  event:<http://purl.org/NET/c4dm/event.owl#>
+PREFIX  foaf:<http://xmlns.com/foaf/0.1/>
+PREFIX  skos:<http://w3.org/2004/02/skos/core#>
+PREFIX  geonames:<http://www.geonames.org/ontology#>
+PREFIX  marcrel:<http://id.loc.gov/vocabulary/relators/>
+PREFIX  rdagr1:<http://rdvocab.info/Elements/>
+PREFIX  umbel: <http://umbel.org/umbel#>
+PREFIX  b3kat: <http://bsb-muenchen.de/ont/b3katOntology#>
+PREFIX n1: <https://ontome.net/ontology/>
+
+SELECT DISTINCT ?geovPerson ?geovPersname ?gndUri ?title ?publ_stat
+WHERE {
+
+  
+      ?s dct:creator ?gndUri;
+       dc:title ?title;
+       rdagr1:publicationStatement ?publ_stat.
+         
+         
+  {SERVICE <https://sparql.geovistory.org/api_v1_project_1483135> {
+
+	SELECT ?geovPerson ?geovPersname (URI(?uri) as ?gndUri)
+    WHERE   {?geovPerson a n1:c21 ;
+            rdfs:label ?geovPersname;
+            n1:p1943 / n1:p1843 ?uri .
+            FILTER ( contains(?uri,"gnd"))
+            }
+            
+           }
+     }
+          
+
+}
+
 
 ## Prepare and test
     PREFIX ... [add the prefixes needed!]
