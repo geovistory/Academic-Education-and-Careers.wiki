@@ -80,15 +80,6 @@ LIMIT 50
 
 
 
-PREFIX n1: <https://ontome.net/ontology/>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX ontome: <https://ontome.net/ontology/>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX rdagr1:<http://rdvocab.info/Elements/>
-PREFIX dc:<http://purl.org/dc/elements/1.1/>
-PREFIX dct:<http://purl.org/dc/terms/>
 
 
 ### Inverse
