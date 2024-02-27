@@ -9,10 +9,10 @@
 
 In this query we limit first to 20 the list of Geovistory persons, then we count how man are linked without restrictions
 
-    PREFIX n1: &lt;https://ontome.net/ontology/&gt;
-    PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
-    PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
-    PREFIX skos: &lt;http://www.w3.org/2004/02/skos/core#&gt;
+    PREFIX n1: <https://ontome.net/ontology/>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX owl: <http://www.w3.org/2002/07/owl#>
+    PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
     SELECT DISTINCT ?geovPerson ?geovPersname ?idRefUri ?prefLabel ?BNFUri 
     WHERE {
@@ -24,7 +24,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
           BIND (URI(?uri) as ?idRefUri)
       }
       LIMIT 50}
-      SERVICE &lt;https://data.idref.fr/sparql&gt; {
+      SERVICE <https://data.idref.fr/sparql> {
           ?idRefUri owl:sameAs ?BNFUri.
     OPTIONAL {
         ?idRefUri skos:prefLabel ?prefLabel .
@@ -41,9 +41,9 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
 
 
 
-    PREFIX n1: &lt;https://ontome.net/ontology/&gt;
-    PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
-    PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
+    PREFIX n1: <https://ontome.net/ontology/>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX owl: <http://www.w3.org/2002/07/owl#>
 
     SELECT (COUNT(*) as ?freq)
     WHERE {
@@ -56,7 +56,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
           BIND (URI(?uri) as ?idRefUri)
       }
       }
-      SERVICE &lt;https://data.idref.fr/sparql&gt; {
+      SERVICE <https://data.idref.fr/sparql> {
           ?idRefUri owl:sameAs ?BNFUri.
               }
             FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
@@ -69,10 +69,10 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
 ### BNF
 
 
-    PREFIX n1: &lt;https://ontome.net/ontology/&gt;
-    PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
-    PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
-    PREFIX skos: &lt;http://www.w3.org/2004/02/skos/core#&gt;
+    PREFIX n1: <https://ontome.net/ontology/>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX owl: <http://www.w3.org/2002/07/owl#>
+    PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
     SELECT DISTINCT ?geovPerson ?BNFUri_corr ?p ?o
     WHERE {
@@ -84,7 +84,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
           BIND (URI(?uri) as ?idRefUri)
       }
       LIMIT 50}
-      SERVICE &lt;https://data.idref.fr/sparql&gt; {
+      SERVICE <https://data.idref.fr/sparql> {
           ?idRefUri owl:sameAs ?BNFUri.
     OPTIONAL {
         ?idRefUri skos:prefLabel ?prefLabel .
@@ -96,7 +96,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
       
       OPTIONAL {
       
-      SERVICE &lt;https://data.bnf.fr/sparql&gt; {
+      SERVICE <https://data.bnf.fr/sparql> {
         ?BNFUri_corr ?p ?o}
       }
       }
@@ -108,10 +108,10 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
 ### BNF count outgoing
 
 
-    PREFIX n1: &lt;https://ontome.net/ontology/&gt;
-    PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
-    PREFIX owl: &lt;http://www.w3.org/2002/07/owl#&gt;
-    PREFIX skos: &lt;http://www.w3.org/2004/02/skos/core#&gt;
+    PREFIX n1: <https://ontome.net/ontology/>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX owl: <http://www.w3.org/2002/07/owl#>
+    PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
     SELECT (COUNT(*) as ?eff) ?p
     WHERE {
@@ -124,7 +124,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
       }
       #LIMIT 50
     }
-      SERVICE &lt;https://data.idref.fr/sparql&gt; {
+      SERVICE <https://data.idref.fr/sparql> {
           ?idRefUri owl:sameAs ?BNFUri.
     OPTIONAL {
         ?idRefUri skos:prefLabel ?prefLabel .
@@ -136,7 +136,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
       
       OPTIONAL {
       
-      SERVICE &lt;https://data.bnf.fr/sparql&gt; {
+      SERVICE <https://data.bnf.fr/sparql> {
         ?BNFUri_corr ?p ?o}
       }
       }
@@ -144,7 +144,7 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
     ORDER BY DESC (?eff)
 
 
-### BNF count incoming
+### BNF count incoming
 
     PREFIX n1: <https://ontome.net/ontology/>
     PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -173,6 +173,49 @@ In this query we limit first to 20 the list of Geovistory persons, then we count
     OPTIONAL {
     SERVICE <https://data.bnf.fr/sparql> {
     ?s ?p ?BNFUri_corr }
+    }
+    }
+    GROUP BY ?p
+    ORDER BY DESC (?eff)
+
+
+
+## Publishing places
+
+
+    PREFIX n1: <https://ontome.net/ontology/>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX owl: <http://www.w3.org/2002/07/owl#>
+    PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+    SELECT (COUNT(*) as ?eff) ?p
+    WHERE {
+    {SELECT *
+    {?geovPerson a n1:c21 ;
+    rdfs:label ?geovPersname;
+    n1:p1943 / n1:p1843 ?uri .
+    FILTER ( strstarts(?uri,"http://www.idref"))
+    BIND (URI(?uri) as ?idRefUri)
+    }
+    #LIMIT 50
+    }
+    SERVICE <https://data.idref.fr/sparql> {
+    ?idRefUri owl:sameAs ?BNFUri.
+    OPTIONAL {
+    ?idRefUri skos:prefLabel ?prefLabel .
+    }
+    }
+    FILTER( CONTAINS(STR(?BNFUri), 'bnf'))
+
+    BIND(URI(CONCAT((STRBEFORE(STR(?BNFUri), "#foaf:Person")), '#about')) AS ?BNFUri_corr)
+
+
+    OPTIONAL {
+
+    SERVICE <https://data.bnf.fr/sparql> {
+    ?s <http://id.loc.gov/vocabulary/relators/aut> ?BNFUri_corr;
+        <http://rdvocab.info/Elements/placeOfPublication> ?placePubl.
+    ?placePubl ?p ?o.    }
     }
     }
     GROUP BY ?p
