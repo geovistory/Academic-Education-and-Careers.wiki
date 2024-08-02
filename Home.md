@@ -1,5 +1,5 @@
 Welcome to the professors_and_universities wiki!
 
 
-* [Table of contents of this wiki](table_of_pages)
+* [Table of contents of this wiki](Table of pages)
 * Notebooks (under construction)
